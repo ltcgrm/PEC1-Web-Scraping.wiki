@@ -19,6 +19,11 @@ El estudio de estos objetos por parte de los astrónomos ha conducido, y contin�
 El propósito de este trabajo es proporcionar un documento con los 110 objetos reconocidos en el catálogo de Messier incluyendo sus principales características, así como, un enlace en el que poder encontrar más información sobres su historia. 
 
 http://www.messier-objects.com/
+
+### Contenido
+
+Incluye campos de nombre del objeto, información básica e información característica del mismo como puede ser el brillo. Además, se incluye enlace a la web para obtener una descripción más detallada. En caso de considerarse interesante o necesario, se podría extraer esta información de detalle en el propio dataset.
+
 ### Agradecimientos
 Durante la realización de esta práctica se han consultado diferentes web con información sobre el catálogo de Messier:
 http://www.messier-objects.com/
