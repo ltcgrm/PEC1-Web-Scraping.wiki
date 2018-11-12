@@ -18,12 +18,6 @@ El estudio de estos objetos por parte de los astrónomos ha conducido, y contin�
 
 El propósito de este trabajo es proporcionar un documento con los 110 objetos reconocidos en el catálogo de Messier incluyendo sus principales características, así como, un enlace en el que poder encontrar más información sobres su historia. 
 
-
-### Licencia
-
-![](http://www.messier-objects.com/wp-content/uploads/2015/08/M78-and-M42.jpg)
-[http://www.messier-objects.com/]
-
-**Miembros del equipo**
-
 **Ficheros incluidos**
+* LICENSE.txt
+* readme
