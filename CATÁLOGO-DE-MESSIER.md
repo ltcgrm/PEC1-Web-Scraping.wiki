@@ -18,13 +18,16 @@ El estudio de estos objetos por parte de los astrónomos ha conducido, y contin�
 
 El propósito de este trabajo es proporcionar un documento con los 110 objetos reconocidos en el catálogo de Messier incluyendo sus principales características, así como, un enlace en el que poder encontrar más información sobres su historia. 
 
+http://www.messier-objects.com/
 ### Agradecimientos
 Durante la realización de esta práctica se han consultado diferentes web con información sobre el catálogo de Messier:
 http://www.messier-objects.com/
+
 http://www.catalogomessier.com/
+
 https://www.astronomia-iniciacion.com/el-catalogo-messier.html
 
-Pero la recopilación de estos datos ha sido posible gracias a la recopilación de la información de los objetos de Messier por Guy McArthur, Mark Elowitz, Hartmut Frommert y Christine Kronberg.
+Pero la recopilación de estos datos ha sido posible gracias a la recopilación de la información de los objetos de Messier por Guy McArthur, Mark Elowitz, Hartmut Frommert y Christine Kronberg autores de la BBDD de http://www.messier.seds.org/. Página de la que se ha extraído la información.
 
 **Información sobre los autores**
 
@@ -50,6 +53,7 @@ Licencia de dominio público pero que no permite el uso de datos con ningún fin
 * messier_catalogue.csv: fichero que recoge la información que se ha considerado relevante y, por tanto, se ha extraído de http://www.messier.seds.org/
 * messierCatalogueScraper.py: contiene la implementación del código que genera el conjunto de datos a partir de la base de datos de la web indicada anteriormente.
 * LICENSE.txt: archivo que incluye la licencia bajo la que se ha calificado el dataset.
+
 
 ### Referencias utilizadas para la realización de la práctica.
 
