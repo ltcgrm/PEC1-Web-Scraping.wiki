@@ -5,7 +5,7 @@ Javier Batuecas Rodríguez
 
 Leticia García Ramos
 
-### Importancia de los datos
+### Importancia de los datos. Contexto e imagen
 Durante los años de 1758 a 1782, Charles Messier , un astrónomo francés ( 1730 - 1817 ), compiló una lista de aproximadamente 100 objetos difusos que eran difíciles de distinguir de los cometas a través de los telescopios de la época.
 
 ![](http://www.messier-objects.com/wp-content/uploads/2015/08/M78-and-M42.jpg)
@@ -18,9 +18,24 @@ El estudio de estos objetos por parte de los astrónomos ha conducido, y contin�
 
 El propósito de este trabajo es proporcionar un documento con los 110 objetos reconocidos en el catálogo de Messier incluyendo sus principales características, así como, un enlace en el que poder encontrar más información sobres su historia. 
 
-**Ficheros incluidos**
-* README.md: Breve descripción del trabajo.
-* messier_catalogue.csv: fichero que recoge la información que se ha considerado relevante y, por tanto, se ha extaído de http://www.messier.seds.org/
-* messierCatalogueScraper.py: contiene la implementación del código que genera el conjunto de datos a partir de la base de datos de la web indicada anteriormente.
-* LICENSE.txt: archivo que incluye la licencia bajo la que se ha calificado el dataset,
+### Agradecimientos
+Durante la realización de esta práctica se han consultado diferentes web con información sobre el catálogo de Messier.
 
+### Inspiración
+
+### Licencia
+Hemos seleccionado para este trabajo: Released Under CC BY-NC-SA 4.0 License (condiciones recogidas en el fichero LICENSE.txt)
+Licencia de dominio público pero que no permite el uso de datos con ningún fin comercial. Nos hemos decantado por esta licencia ya que consideramos que los datos pueden ser usados como ayuda para diversos estudios y así se podrá acceder libremente a ellos, pero no podrán usarse con fines comerciales.
+
+### Ficheros incluidos 
+* README.md: Breve descripción del trabajo.
+* messier_catalogue.csv: fichero que recoge la información que se ha considerado relevante y, por tanto, se ha extraído de http://www.messier.seds.org/
+* messierCatalogueScraper.py: contiene la implementación del código que genera el conjunto de datos a partir de la base de datos de la web indicada anteriormente.
+* LICENSE.txt: archivo que incluye la licencia bajo la que se ha calificado el dataset.
+
+### Referencias utilizadas para la realización de la práctica.
+
+https://jarroba.com/scraping-python-beautifulsoup-ejemplos/
+
+https://docs.python.org/3/tutorial/index.html
+https://www.lawebdelprogramador.com/foros/Python/1574263-beautifulSoup-y-extraccion-de-datos-de-tablas.html
