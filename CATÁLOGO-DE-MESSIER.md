@@ -20,7 +20,7 @@ El propósito de este trabajo es proporcionar un documento con los 110 objetos r
 
 **Ficheros incluidos**
 * README.md: Breve descripción del trabajo.
-* messier_catalogue.csv
-* messierCatalogueScraper.py
-* LICENSE.txt
+* messier_catalogue.csv: fichero que recoge la información que se ha considerado relevante y, por tanto, se ha extaído de http://www.messier.seds.org/
+* messierCatalogueScraper.py: contiene la implementación del código que genera el conjunto de datos a partir de la base de datos de la web indicada anteriormente.
+* LICENSE.txt: archivo que incluye la licencia bajo la que se ha calificado el dataset,
 
