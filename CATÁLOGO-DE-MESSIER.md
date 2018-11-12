@@ -19,9 +19,27 @@ El estudio de estos objetos por parte de los astrónomos ha conducido, y contin�
 El propósito de este trabajo es proporcionar un documento con los 110 objetos reconocidos en el catálogo de Messier incluyendo sus principales características, así como, un enlace en el que poder encontrar más información sobres su historia. 
 
 ### Agradecimientos
-Durante la realización de esta práctica se han consultado diferentes web con información sobre el catálogo de Messier.
+Durante la realización de esta práctica se han consultado diferentes web con información sobre el catálogo de Messier:
+http://www.messier-objects.com/
+http://www.catalogomessier.com/
+https://www.astronomia-iniciacion.com/el-catalogo-messier.html
+
+Pero la recopilación de estos datos ha sido posible gracias a la recopilación de la información de los objetos de Messier por Guy McArthur, Mark Elowitz, Hartmut Frommert y Christine Kronberg.
+
+**Información sobre los autores**
+
+A continuación se indican una serie de estudios publicados:
+
+Elowitz, R. Mark, Scholarly Research Project, Space Studies Department, University of North Dakota (2012), A Search for Variations of the Fine Structure Constant Using Quasar Absorption Lines.
+
+Dayton, David C., Elowitz, Robert M., Lasche, James B., and Hanes, Stephen A., Simulating Range-Amplitude Returns for the LARRA (Laser Radar for Recognition and Assessment) Program, Proc. SPIE Vol. 4490, p. 256-265., 2001.
+
+
 
 ### Inspiración
+Como astrónomos aficionados, consideramos muy útil una recopilación de los objetos celestes más importantes y/o interesantes para observar con equipos de calidad no profesional.
+Para astrónomos profesionales, como hemos mencionado antes, la contribución de Messier es la base de muchos descubrimientos posteriores.
+
 
 ### Licencia
 Hemos seleccionado para este trabajo: Released Under CC BY-NC-SA 4.0 License (condiciones recogidas en el fichero LICENSE.txt)
@@ -36,6 +54,5 @@ Licencia de dominio público pero que no permite el uso de datos con ningún fin
 ### Referencias utilizadas para la realización de la práctica.
 
 https://jarroba.com/scraping-python-beautifulsoup-ejemplos/
-
 https://docs.python.org/3/tutorial/index.html
 https://www.lawebdelprogramador.com/foros/Python/1574263-beautifulSoup-y-extraccion-de-datos-de-tablas.html
