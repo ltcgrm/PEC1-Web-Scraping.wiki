@@ -58,6 +58,7 @@ Licencia de dominio público pero que no permite el uso de datos con ningún fin
 * messier_catalogue.csv: fichero que recoge la información que se ha considerado relevante y, por tanto, se ha extraído de http://www.messier.seds.org/
 * messierCatalogueScraper.py: contiene la implementación del código que genera el conjunto de datos a partir de la base de datos de la web indicada anteriormente.
 * LICENSE.txt: archivo que incluye la licencia bajo la que se ha calificado el dataset.
+* PEC1.pdf: Respuestas a las preguntas (texto incluido en esta Wiki).
 
 
 ### Referencias utilizadas para la realización de la práctica.
