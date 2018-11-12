@@ -19,5 +19,8 @@ El estudio de estos objetos por parte de los astrónomos ha conducido, y contin�
 El propósito de este trabajo es proporcionar un documento con los 110 objetos reconocidos en el catálogo de Messier incluyendo sus principales características, así como, un enlace en el que poder encontrar más información sobres su historia. 
 
 **Ficheros incluidos**
+* README.md: Breve descripción del trabajo.
+* messier_catalogue.csv
+* messierCatalogueScraper.py
 * LICENSE.txt
-* readme
+
